@@ -55,16 +55,16 @@ int main(int argc, char* argv[])
     scene.AddObject(std::make_unique<Sphere>(glm::vec3{ 3.0f, 1.0f, -1.0f }, 1.0f, redLightMaterial));
     scene.AddObject(std::make_unique<Plane>(glm::vec3{ 0.0f, -2.0f, 0.0f }, glm::vec3{ 0.0f, 1.0f, 0.0f }, groundMaterial));
 
-    std::shared_ptr<Material> materials[] = { red_materil, blue_materil, green_materil };
+    std::shared_ptr<Material> materials[] = { red_materil, blue_materil, green_materil, glassMaterial, whiteLightMaterial};
 
-   /* for (size_t i = 0; i < 10; i++)
+    for (size_t i = 0; i < 10; i++)
     {
-        scene.AddObject(std::make_unique<Sphere>(glm::vec3{ Random::GetFloat(-5,5),Random::GetFloat(-5,5),Random::GetFloat(-5,5) }, Random::GetFloat(0.2f, 2.0f), materials[rand()% 3]));
+        scene.AddObject(std::make_unique<Sphere>(glm::vec3{ Random::GetFloat(-5,5),Random::GetFloat(-5,5),Random::GetFloat(-5,5) }, Random::GetFloat(0.2f, 2.0f), materials[rand()% 5]));
 
-    }*/
+    }
 
 
-    scene.Render(framebuffer, camera, 1 ,5);
+    scene.Render(framebuffer, camera, 50 ,5);
 
     bool quit = false;
 
