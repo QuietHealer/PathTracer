@@ -50,10 +50,10 @@ int main(int argc, char* argv[])
     scene.AddObject(std::make_unique<Sphere>(glm::vec3{ -2,0,-7 }, 2.0f,red_materil));
     scene.AddObject(std::make_unique<Sphere>(glm::vec3{ 2,0,-3 }, 1.0f,blue_materil));
     scene.AddObject(std::make_unique<Sphere>(glm::vec3{ -3.0f, 0.0f, -3.0f }, 2.0f, glassMaterial));
-    //scene.AddObject(std::make_unique<Sphere>(glm::vec3{ 2.0f, 0.0f, 2.0f }, 1.5f, coloredGlassMaterial));
-    //scene.AddObject(std::make_unique<Sphere>(glm::vec3{ 0.0f, 3.0f, -3.0f }, 1.5f, whiteLightMaterial));
-    //scene.AddObject(std::make_unique<Sphere>(glm::vec3{ 3.0f, 1.0f, -1.0f }, 1.0f, redLightMaterial));
-    //scene.AddObject(std::make_unique<Plane>(glm::vec3{ 0.0f, -2.0f, 0.0f }, glm::vec3{ 0.0f, 1.0f, 0.0f }, groundMaterial));
+    scene.AddObject(std::make_unique<Sphere>(glm::vec3{ 2.0f, 0.0f, 2.0f }, 1.5f, coloredGlassMaterial));
+    scene.AddObject(std::make_unique<Sphere>(glm::vec3{ 0.0f, 3.0f, -3.0f }, 1.5f, whiteLightMaterial));
+    scene.AddObject(std::make_unique<Sphere>(glm::vec3{ 3.0f, 1.0f, -1.0f }, 1.0f, redLightMaterial));
+    scene.AddObject(std::make_unique<Plane>(glm::vec3{ 0.0f, -2.0f, 0.0f }, glm::vec3{ 0.0f, 1.0f, 0.0f }, groundMaterial));
 
     std::shared_ptr<Material> materials[] = { red_materil, blue_materil, green_materil };
 
@@ -64,7 +64,7 @@ int main(int argc, char* argv[])
     }*/
 
 
-    scene.Render(framebuffer, camera, 40 ,5);
+    scene.Render(framebuffer, camera, 1 ,5);
 
     bool quit = false;
 
