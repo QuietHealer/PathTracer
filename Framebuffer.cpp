@@ -3,8 +3,8 @@
 #include <algorithm>
 #include <stdexcept>
 
-Framebuffer::Framebuffer(SDL_Renderer* renderer, int width, int height)
-    : m_width(width),
+Framebuffer::Framebuffer(SDL_Renderer* renderer, int width, int height):
+    m_width(width),
     m_height(height),
     m_pixels(width* height, SDL_Color{ 0, 0, 0, 255 })
 {
